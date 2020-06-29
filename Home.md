@@ -26,4 +26,26 @@ le vendeur
 
 ***
 # Proposition d'idée
-> 
+
+***
+
+# Carnet de produit
+
+***
+# Calendrier
+
+***
+# Architecture et design
+
+***
+# Sprint 
+
+***
+
+# Présentation finale
+
+***
+# Poster
+
+***
+# Tools
