@@ -1,11 +1,17 @@
 #  Welcome to the Venter wiki!
 
+***
+
 # App_Name : Venter
+
+***
 
 # Team_MMS
 1. Sokhna Fatou Modou Mame GUEYE
 2. Mame Fatou Mariama Satou DIOUF
 3. Moussa GASSAMA
+
+***
 
 # App description
 VENTER est une application de vente en ligne visant a facilite l'achat et la vente. VENTER est une excellente façon de se lancer dans la vente en ligne, elle permette de pouvoir rester cher soit poster et acheter des produits de tout type.dans l'application on peut se connecter ou s'inscrire si on n'a pas de compte. il y'a comme utilisateur le vendeur et l'acheteur. 
@@ -17,3 +23,5 @@ le vendeur pourra :
 le vendeur 
   
 . après création de son compte pourra visiter les boutique, choisir des produits, et passer sa commande
+
+***
