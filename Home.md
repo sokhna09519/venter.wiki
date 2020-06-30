@@ -58,6 +58,9 @@ Sprint : 18 juin au 2 juillet
 # Poster
 
 ***
+# Technologies API utilisées et sources
+
+***
 # Tools
 ###  . Android studio
 ###  . Github
