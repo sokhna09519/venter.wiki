@@ -30,6 +30,10 @@ le vendeur
 [Click ici](Fonctionnalités)
 
 ***
+#Problématiques
+[Click ici](Problématiques)
+
+***
 
 # Carnet de produit
 
