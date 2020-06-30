@@ -27,7 +27,7 @@ le vendeur
 
 ***
 # Fonctionnalités
-[[ici]](Fonctionnalités)
+# [[Click ici]](Fonctionnalités)
 
 ***
 
