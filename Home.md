@@ -16,13 +16,14 @@
 
 # Description de l'application
 VENTER est une application de vente en ligne visant a facilite l'achat et la vente. VENTER est une excellente façon de se lancer dans la vente en ligne, elle permette de pouvoir rester cher soit poster et acheter des produits de tout type.dans l'application on peut se connecter ou s'inscrire si on n'a pas de compte. il y'a comme utilisateur le vendeur et l'acheteur. 
+
  
 le vendeur pourra : 
     
-. Apres inscription, créer sa boutique et y poster ces produits avec les noms des produits, les catégories, les prix, les descriptions...
+. peut s'inscrire en mettant le nom de boutique,la description de boutique  ,sa ville ,son addresse ,son numero de telephone ,son mail pour que les acheteur puis voir son profil et ses contact
  
 le vendeur 
-  
+   créer sa boutique et y poster ces produits avec les noms des produits, les catégories, les prix, les descriptions...
 . 
 ***
 # Fonctionnalités
