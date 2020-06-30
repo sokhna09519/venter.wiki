@@ -30,8 +30,8 @@ le vendeur
 [Click ici](Fonctionnalités)
 
 ***
-#Problématiques
-[Click ici](Problématiques)
+# Problématiques
+[Click ici](Problématique)
 
 ***
 
