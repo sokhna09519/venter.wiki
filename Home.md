@@ -26,7 +26,7 @@ le vendeur
 . après création de son compte pourra visiter les boutique, choisir des produits, et passer sa commande
 
 ***
-`Fonctionnalités` 
+# Fonctionnalités
 
 
 ***
