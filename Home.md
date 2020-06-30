@@ -10,7 +10,7 @@
 1. Sokhna Fatou Modou Mame GUEYE
 2. Mame Fatou Mariama Satou DIOUF
 3. Moussa GASSAMA
-![](https://drive.google.com/file/d/1exuZLC30ZvHXMr2BRXHrwo0jAHOTF9xe/view?usp=sharing)
+![Team_MMS.png](https://drive.google.com/file/d/1exuZLC30ZvHXMr2BRXHrwo0jAHOTF9xe/view?usp=sharing)
 ***
 
 # Description de l'application
