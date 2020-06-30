@@ -10,6 +10,7 @@
 1. Sokhna Fatou Modou Mame GUEYE
 2. Mame Fatou Mariama Satou DIOUF
 3. Moussa GASSAMA
+
 ![Team_MMS](https://user-images.githubusercontent.com/67080245/86119241-a0f3ad00-bac1-11ea-9174-092a123dae1d.png)
 ***
 
