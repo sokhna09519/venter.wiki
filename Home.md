@@ -74,6 +74,7 @@ US8 (Déconnexion Vendeur)
 ***
 
 # Présentation finale
+[Présentation](https://docs.google.com/presentation/d/1N7l98bdnpHVxSnANJXM_7fCzZm1q21tXWBqfvp5uBKE/edit#slide=id.g7e04708f0e_0_117)
 
 ***
 # Poster
