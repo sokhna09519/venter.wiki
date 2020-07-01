@@ -52,9 +52,19 @@ Sprint : 18 juin au 2 juillet
 
 ### sprint goal
 
+US1 (Création compte)
+
+US2 (Connexion Vendeur)
+
+US3 (Ajouter des produits)
+
+US4 (Consulter les produits)
+
+US8 (Déconnexion Vendeur)
+
 ### sprint demo
 
-### sprint rétrospective
+[sprint rétrospective](Sprint)
 
 ***
 
