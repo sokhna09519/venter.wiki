@@ -64,7 +64,7 @@ US8 (Déconnexion Vendeur)
 
 ### sprint demo
 
-[sprint rétrospective](Sprint)
+[sprint rétrospective](https://github.com/sokhna09519/venter/wiki/Sprint)
 
 ***
 
