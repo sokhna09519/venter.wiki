@@ -50,6 +50,12 @@ Sprint : 18 juin au 2 juillet
 ***
 # Sprint 
 
+### sprint goal
+
+### sprint demo
+
+### sprint rétrospective
+
 ***
 
 # Présentation finale
