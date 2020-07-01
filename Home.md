@@ -63,6 +63,7 @@ US4 (Consulter les produits)
 US8 (Déconnexion Vendeur)
 
 ### sprint demo
+[Video](https://photos.app.goo.gl/5LJu7ZAYpZ6MTgHK9)
 
 [sprint rétrospective](https://github.com/sokhna09519/venter/wiki/Sprint)
 
