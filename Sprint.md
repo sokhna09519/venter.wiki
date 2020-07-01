@@ -1,9 +1,9 @@
 sprint rétrospective
-Sprint goal :
+Sprint goal : US implantées US1 (Création compte)   US2 (Connexion Vendeur)  US3 (Ajouter des produits)  US4 (Consulter les produits)  US8 (Déconnexion Vendeur)
 
 
-US implantées :
-US1 (Voir publication(s)), 2 (Commentaire), 3 (Liste des chambres), 4 (Déconnexion), 8 (Publication d'activités)
+
+US implantées US1 (Création compte)   US2 (Connexion Vendeur)  US3 (Ajouter des produits)  US4 (Consulter les produits)  US8 (Déconnexion Vendeur)
 
 Nombre de US implantées versus planifiées :
 5/8
