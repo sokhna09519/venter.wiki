@@ -65,7 +65,7 @@ US8 (Déconnexion Vendeur)
 ### sprint demo
 [Video](https://photos.app.goo.gl/5LJu7ZAYpZ6MTgHK9)
 
-[apk]
+[apk](https://drive.google.com/file/d/1OERMW7FGDxTZ6uMwMourVrCpEyg29WJ4/view?usp=sharing)
 
 ###  Sprint rétrospective
 
