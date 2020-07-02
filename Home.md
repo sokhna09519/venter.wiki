@@ -63,7 +63,7 @@ US4 (Consulter les produits)
 US8 (Déconnexion Vendeur)
 
 ### sprint demo
-[Video](https://photos.app.goo.gl/5LJu7ZAYpZ6MTgHK9)
+[Video]( https://photos.app.goo.gl/Xu1SP8jzMbH2GBAS6)
 
 [apk](https://drive.google.com/file/d/1OERMW7FGDxTZ6uMwMourVrCpEyg29WJ4/view?usp=sharing)
 
